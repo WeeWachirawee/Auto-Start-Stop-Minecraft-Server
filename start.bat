@@ -1,0 +1,1 @@
+java -Xmx6G -Xms4G -XX:+UseG1GC -jar fabric-server-launch.jar nogui
